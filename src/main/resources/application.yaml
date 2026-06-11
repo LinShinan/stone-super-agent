@@ -7,8 +7,13 @@ spring:
     dashscope:
       chat:
         options:
-          model: qwen3-max
-
+          model: deepseek-v4-flash
+  data:
+    redis:
+      host: 192.168.41.135
+      port: 6379
+      password: 123456
+      database: 4
 server:
   servlet:
     context-path: /api
@@ -30,3 +35,13 @@ knife4j:
   enable: true
   setting:
     language: zh_cn
+
+#logging:
+#  level:
+#    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG
+
+
+stone:
+  ai:
+    memory:
+      max: 50
